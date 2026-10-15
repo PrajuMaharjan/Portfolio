@@ -8,7 +8,7 @@ This is a single-page portfolio site that highlights who I am, what I work on, a
 
 ## Tech Stack
 
-- **React** – component-based UI
+- **React/Next JS** – component-based UI with Server Side Rendering
 - **Tailwind CSS** – styling and layout
 
 ## Features
@@ -39,20 +39,14 @@ cd <repo-name>
 npm install
 
 # Start the development server
-npm start
+npm run dev
 ```
 
-The app will run locally at `http://localhost:3000`.
-
-### Build
-
-```bash
-npm run build
-```
+The app will run locally at `http://localhost:5173`.
 
 ## Live Demo
 
-Not deployed yet — coming soon.
+Not deployed yet — coming soon. Planned to deploy on Vercel.
 
 ## Contact
 
