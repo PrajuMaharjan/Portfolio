@@ -46,7 +46,7 @@ The app will run locally at `http://localhost:5173`.
 
 ## Live Demo
 
-Not deployed yet — coming soon. Planned to deploy on Vercel.
+Not deployed yet — coming soon. Planned to deploy on my personal domain.
 
 ## Contact
 
